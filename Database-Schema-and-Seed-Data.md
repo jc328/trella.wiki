@@ -2,7 +2,7 @@
 
 ## Users
 
-column name | data type | details
+Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 name | string | not null
@@ -15,7 +15,7 @@ updated_at | datetime | not null
 
 ## Boards
 
-column name | data type | details
+Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 title | string | not null
@@ -26,7 +26,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Lists
-column name | data type | details
+Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 title | string | not null
@@ -36,7 +36,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Cards
-column name | data type | details
+Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 title | string | not null
@@ -47,7 +47,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Permissions
-column name | data type | details
+Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 user_id | integer | foreign_key, not null
