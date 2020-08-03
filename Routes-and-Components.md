@@ -11,4 +11,9 @@
 * Display recently viewed boards
 * Display all boards, allowing standard CRUD Operations
 
-**Display**
+**Card**
+* Display Title
+* Display Content
+
+***
+## Secondary Components
