@@ -19,7 +19,7 @@ Column_Name | Data_Type | Attributes
 ------| ----------| -------
 id | integer | primary key, not null
 title | string | not null
-owner_id | integer | foreign_key, not null
+user_id | integer | foreign_key, not null
 favorite | bool | default: false
 archive | bool | default: false
 created_at | datetime | not null
