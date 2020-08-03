@@ -16,4 +16,16 @@
 * Display Content
 
 ***
+
 ## Secondary Components
+
+**Login**
+* User login page with standard checks
+* User authenticated via OAuth
+
+**Account Creation**
+* Checks against current accounts
+* Creates a new Account if one does not exist
+
+**Permissions**
+* Grants user different permissions.  Read, Write, Destroy
