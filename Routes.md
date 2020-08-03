@@ -12,7 +12,6 @@
 ## Sign up Page
 > '/signup' - Allows users to login
 
-
 ## User Landing Page - Board View
 > '/:username/boards' - Allows users to login
 
