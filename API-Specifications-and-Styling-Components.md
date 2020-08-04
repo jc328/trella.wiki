@@ -2,10 +2,12 @@
 * Redux
 * Redux Thunk
 * Google OAuth
-* react-dnd
+* React-dnd
+* React-Router
 
 ***
 ## Styling Components
 * Semantic
 * React Transitions
+* Material Ui
 
